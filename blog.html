@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog — Haar Shringaar</title>
+    <meta name="description" content="Stories, styling guides, and cultural deep-dives from the Haar Shringaar team." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="nav-container">
+            <div class="logo"><a href="index.html">Haar Shringaar<span class="logo-tagline">Jewelry Woven with
+                        Culture</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="inspiration.html">Inspiration</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="cart-trigger" aria-label="Cart">🛍️<span class="cart-count">0</span></button></li>
+                <li><a href="shop.html" class="btn-nav">Shop Now</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </nav>
+        <nav class="mobile-menu">
+            <a href="index.html">Home</a><a href="about.html">About Us</a><a href="shop.html">Shop</a>
+            <a href="inspiration.html">Inspiration</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="page-hero silk-texture">
+        <div class="hero-slides">
+            <div class="hero-slide active"><img src="images/han.jpeg" class="hero-slide-img" alt="Stories" /></div>
+            <div class="hero-slide"><img src="images/sa.webp" class="hero-slide-img" alt="Craft" /></div>
+            <div class="hero-slide"><img src="images/z.webp" class="hero-slide-img" alt="Spirit" /></div>
+            <div class="hero-slide"><img src="images/qam.webp" class="hero-slide-img" alt="Soul" /></div>
+        </div>
+        <div class="hero-overlay" style="background: rgba(0,0,0,0.5);"></div>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Blog</span></div>
+        <h1>Haar <em>Stories</em></h1>
+        <p>Tales of craftsmanship, styling guides, and the enduring soul of Punjab</p>
+    </section>
+
+    <!-- FEATURED POST -->
+    <section class="section luxury-print" style="background:var(--cream);">
+        <div class="container">
+            <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center;" class="reveal">
+                <div class="ornamental-frame" style="border-radius:20px;overflow:hidden;height:360px;">
+                    <img src="images/image 4.webp" alt="Featured Story"
+                        style="width:100%;height:100%;object-fit:cover;" />
+                </div>
+                <div>
+                    <span class="section-label">Featured</span>
+                    <h2 class="section-title" style="font-size:1.8rem;">How to Style Jhumkas for <span>Every
+                            Occasion</span></h2>
+                    <p style="line-height:1.9;margin-bottom:1.5rem;opacity:0.85;">From pairing classic gold jhumkas with
+                        a silk saree to rocking teal enamel drops with a boho co-ord set — we break down every look step
+                        by step.</p>
+                    <div class="blog-meta"><span>📅 Jan 15, 2025</span><span>·</span><span>✍️ Ramandeep
+                            Dhillon</span><span>·</span><span>7 min read</span></div>
+                    <div style="margin-top:1.5rem">
+                        <button class="btn btn-primary" onclick="openBlogArticle('jhumka-guide')">Read Full Article
+                            ✦</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG GRID -->
+    <section class="section" style="background:#FFF8F0;">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:2.5rem" class="reveal">
+                <span class="section-label">All Stories</span>
+                <h2 class="section-title">Latest from <span>the Blog</span></h2>
+            </div>
+            <div class="blog-grid">
+
+                <article class="blog-card reveal">
+                    <div class="blog-card-img blog-c1 ornamental-frame">
+                        <img src="images/image 11.jpg" alt="Phulkari Legacy"
+                            style="width:100%;height:100%;object-fit:cover;" />
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="tag">Culture</span>
+                        <h3>The History of Phulkari: A 500-Year Legacy</h3>
+                        <p>Discover how Punjabi women have been stitching stories into fabric since before the Mughal
+                            era — and why it still matters today.</p>
+                        <div class="blog-meta"><span>📅 Feb 10, 2025</span><span>·</span><span>5 min read</span></div>
+                    </div>
+                </article>
+
+                <article class="blog-card reveal delay-1">
+                    <div class="blog-card-img blog-c2 ornamental-frame">
+                        <img src="images/image 6.webp" alt="Gen Z Jewelry"
+                            style="width:100%;height:100%;object-fit:cover;" />
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="tag">Styling</span>
+                        <h3>Gen Z Meets Grandma's Jewelry Box</h3>
+                        <p>Our design lead shows you how to mix heirloom kundan pieces with your favourite streetwear —
+                            complete with look-by-look inspiration.</p>
+                        <div class="blog-meta"><span>📅 Jan 28, 2025</span><span>·</span><span>6 min read</span></div>
+                        <div style="margin-top:1rem">
+                            <button class="btn btn-outline btn-sm" onclick="openBlogArticle('genz-styling')">Read Story
+                                ✦</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card reveal delay-2">
+                    <div class="blog-card-img blog-c3 ornamental-frame">
+                        <img src="images/image 7.jpg" alt="Bridal Jewelry Guide"
+                            style="width:100%;height:100%;object-fit:cover;" />
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="tag">Bridal</span>
+                        <h3>The Ultimate Punjabi Bridal Jewelry Guide</h3>
+                        <p>Maang tikka, choker, nath, kangana — every piece decoded, with advice on choosing what works
+                            for your face shape and neckline.</p>
+                        <div class="blog-meta"><span>📅 Jan 5, 2025</span><span>·</span><span>9 min read</span></div>
+                    </div>
+                </article>
+
+                <article class="blog-card reveal">
+                    <div class="blog-card-img" style="height:220px;overflow:hidden;"><img src="images/image 3.jpg"
+                            alt="Artisan Workshop" style="width:100%;height:100%;object-fit:cover;" /></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Craft</span>
+                        <h3>Inside the Patiala Workshop: A Day with Ustad Harjinder</h3>
+                        <p>We spent a day with our master kundan setter to understand the painstaking process behind
+                            each necklace you wear.</p>
+                        <div class="blog-meta"><span>📅 Dec 20, 2024</span><span>·</span><span>4 min read</span></div>
+                        <div style="padding: 0 1.5rem 1.5rem;">
+                            <button class="btn btn-outline btn-sm" onclick="openBlogArticle('patiala-workshop')">Read
+                                Story ✦</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card reveal delay-1">
+                    <div class="blog-card-img" style="height:220px;overflow:hidden;"><img src="images/image 2.webp"
+                            alt="Sustainable Jewelry" style="width:100%;height:100%;object-fit:cover;" /></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Sustainability</span>
+                        <h3>How We Make Jewelry with a Smaller Footprint</h3>
+                        <p>Recycled gold, natural dyes, plastic-free packaging — our commitment to the earth explained
+                            simply and honestly.</p>
+                        <div class="blog-meta"><span>📅 Dec 8, 2024</span><span>·</span><span>5 min read</span></div>
+                    </div>
+                </article>
+
+                <article class="blog-card reveal delay-2">
+                    <div class="blog-card-img" style="height:220px;overflow:hidden;"><img src="images/image 4.webp"
+                            alt="Community Stories" style="width:100%;height:100%;object-fit:cover;" /></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Community</span>
+                        <h3>Letters from Our Community: Why They Wear Haar Shringaar</h3>
+                        <p>Real stories from customers across India and the world who chose to wear their roots with
+                            pride — and how it changed something for them.</p>
+                        <div class="blog-meta"><span>📅 Nov 25, 2024</span><span>·</span><span>7 min read</span></div>
+                    </div>
+                    <div style="padding: 0 1.5rem 1.5rem;">
+                        <button class="btn btn-outline btn-sm" onclick="openBlogArticle('phulkari-history')">Read Story
+                            ✦</button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="newsletter-strip">
+        <div class="container" style="position:relative">
+            <h3>Stories in Your Inbox 🌸</h3>
+            <p>New articles every week — culture, craft & style</p>
+            <form class="newsletter-form"><input type="email" placeholder="Your email" required /><button type="submit"
+                    class="btn btn-gold">Subscribe</button></form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><a href="index.html">Haar Shringaar</a></div>
+                    <p>Celebrating Punjab's timeless jewelry tradition for the modern woman.</p>
+                    <div class="footer-social"><a href="#">📷</a><a href="#">📌</a><a href="#">📘</a><a href="#">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Culture</a></li>
+                        <li><a href="#">Styling</a></li>
+                        <li><a href="#">Bridal</a></li>
+                        <li><a href="#">Craft</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Haar Shringaar. All rights reserved.</p>
+                <p>Privacy Policy · Terms</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay"></div>
+    <aside class="cart-sidebar" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h4>🛍️ My Cart</h4><button class="cart-close">✕</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total:</span><span class="cart-total-amount">₹0</span></div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center"
+                onclick="showToast('🚀 Checkout coming soon!')">Checkout →</button>
+        </div>
+    </aside>
+    <script src="main.js"></script>
+</body>
+
+</html>

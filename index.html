@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haar Shringaar — Jewelry Woven with Culture</title>
+  <meta name="description"
+    content="Haar Shringaar — Punjab-inspired jewelry blending traditional craftsmanship with modern Gen Z style. Shop kundan, jhumka, maang tikka and more." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <div class="logo">
+        <a href="index.html" aria-label="Haar Shringaar Home">Haar Shringaar<span class="logo-tagline">Jewelry Woven
+            with Culture</span></a>
+      </div>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="inspiration.html">Inspiration</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <button class="cart-trigger" aria-label="Shopping cart">🛍️<span class="cart-count"
+              aria-live="polite">0</span></button>
+        </li>
+        <li><a href="shop.html" class="btn-nav">Shop Now</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu"
+        id="hamburgerBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="shop.html">Shop</a>
+      <a href="inspiration.html">Inspiration</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="shop.html" style="color:var(--deep-red);font-weight:700">🛍️ Shop Now</a>
+    </nav>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" aria-label="Hero section">
+    <div class="hero-slides" role="region" aria-roledescription="carousel" aria-label="Featured collection">
+      <div class="hero-slide active" role="group" aria-label="Slide 1 of 6">
+        <img src="images/z.webp" alt="Traditional Punjabi jewelry - Heritage" class="hero-slide-img" />
+      </div>
+      <div class="hero-slide" role="group" aria-label="Slide 2 of 6">
+        <img src="images/w.webp" alt="Traditional Punjabi jewelry - The Lady in Red" class="hero-slide-img" />
+      </div>
+      <div class="hero-slide" role="group" aria-label="Slide 3 of 6">
+        <img src="images/v.webp" alt="Gen Z jewelry aesthetic" class="hero-slide-img" />
+      </div>
+      <div class="hero-slide" role="group" aria-label="Slide 4 of 6">
+        <img src="images/d.avif" alt="Signature Collection" class="hero-slide-img" />
+      </div>
+      <div class="hero-slide" role="group" aria-label="Slide 5 of 6">
+        <img src="images/nim.webp" alt="Nim Collection" class="hero-slide-img" />
+      </div>
+      <div class="hero-slide" role="group" aria-label="Slide 6 of 6">
+        <img src="images/l.jpg" alt="Luxury Series" class="hero-slide-img" />
+      </div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <span class="hero-badge">✦ New Collection 2026 ✦</span>
+        <h1 class="hero-title">
+          Punjab's <span>Heritage</span>,<br>Your Modern <span>Story</span>
+        </h1>
+        <p class="hero-tagline">Jewelry Woven with Culture</p>
+        <p class="hero-desc">
+          Each piece tells a tale — of Phulkari threads, of mustard fields at dawn,
+          of grandmothers' hands shaping gold into love. Wear your roots, own your era.
+        </p>
+        <div class="hero-ctas">
+          <a href="shop.html" class="btn btn-primary">
+            <span>🛍️</span> Shop Now
+          </a>
+          <a href="shop.html#fusion" class="btn btn-outline">
+            <span>✨</span> Explore Fusion Collection
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots" role="tablist" aria-label="Carousel navigation">
+      <button class="hero-dot active" role="tab" aria-selected="true" aria-label="Slide 1" data-slide="0"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-slide="1"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-slide="2"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 4" data-slide="3"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 5" data-slide="4"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 6" data-slide="5"></button>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE STRIP ══ -->
+  <div
+    style="background:linear-gradient(135deg,var(--deep-red),var(--mustard));color:var(--white);padding:12px 0;overflow:hidden;"
+    aria-hidden="true">
+    <div
+      style="display:flex;gap:3rem;animation:marquee 20s linear infinite;white-space:nowrap;font-size:0.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;">
+      <span>✦ Free Shipping on Orders Above ₹999</span>
+      <span>✦ Handcrafted Punjabi Jewelry</span>
+      <span>✦ Traditional Meets Modern</span>
+      <span>✦ New Bridal Collection Available</span>
+      <span>✦ Free Shipping on Orders Above ₹999</span>
+      <span>✦ Handcrafted Punjabi Jewelry</span>
+      <span>✦ Traditional Meets Modern</span>
+      <span>✦ New Bridal Collection Available</span>
+    </div>
+  </div>
+  <style>
+    @keyframes marquee {
+      from {
+        transform: translateX(0)
+      }
+
+      to {
+        transform: translateX(-50%)
+      }
+    }
+  </style>
+
+  <!-- ══ ABOUT PREVIEW ══ -->
+  <section class="about-section section luxury-print silk-texture" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-flex reveal">
+          <div class="home-image-stack">
+            <div class="home-img-1"><img src="images/z.webp" alt="Artisan heritage" /></div>
+            <div class="home-img-2"><img src="images/p.jpg" alt="Modern styling" /></div>
+            <div class="home-img-3"><img src="images/w.webp" alt="Bridal legacy" />
+            </div>
+            <div class="home-collage-badge">
+              <span>Authentic</span>
+              <strong>Punjab</strong>
+            </div>
+          </div>
+          <div class="about-text-content">
+            <span class="section-label">Over 15 Years of Heritage</span>
+            <h2 class="section-title">Preserving the <span>Soul</span> of Punjab</h2>
+            <p>Haar Shringaar isn't just a brand; it's a movement to keep Punjabi craftsmanship alive in a fast-paced
+              world. For over a decade, we've partnered with the finest 'karigars' (artisans) in Patiala and Amritsar to
+              bring you jewelry that feels like an heirloom from the very first day.</p>
+            <p>Our mission is simple: To weave culture into every design, ensuring that the stories of our ancestors are
+              whispered through the gold and gems you wear.</p>
+            <a href="about.html" class="btn btn-outline" style="margin-top:1.5rem">Our Full Story →</a>
+          </div>
+        </div>
+        <div class="about-text reveal delay-2">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title" id="about-heading">Rooted in <span>Punjab</span>,<br>Loved by the World</h2>
+          <div class="divider-ornament"><span>✦</span></div>
+          <p class="section-subtitle">
+            Haar Shringaar was born from the golden fields of Punjab — a love letter to Phulkari embroidery,
+            kundan craftsmanship, and the women who wear both a bindi and AirPods.
+            We believe tradition is not a constraint but a superpower.
+          </p>
+          <div class="stats-row" role="list">
+            <div class="stat-item" role="listitem">
+              <div class="num" data-counter data-target="500" data-suffix="+">500+</div>
+              <div class="label">Designs</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="num" data-counter data-target="10000" data-suffix="+">10k+</div>
+              <div class="label">Happy Customers</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="num" data-counter data-target="25" data-suffix="+">25+</div>
+              <div class="label">Artisan Families</div>
+            </div>
+          </div>
+          <div style="margin-top:2rem">
+            <a href="about.html" class="btn btn-primary">Our Story →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FEATURED PRODUCTS ══ -->
+  <section class="shop-section section" aria-labelledby="products-heading">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:1rem" class="reveal">
+        <span class="section-label">Featured Picks</span>
+        <h2 class="section-title" id="products-heading">Our <span>Bestsellers</span></h2>
+      </div>
+      <div class="filter-bar reveal" role="group" aria-label="Product filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="traditional">Traditional</button>
+        <button class="filter-btn" data-filter="modern">Modern</button>
+        <button class="filter-btn" data-filter="fusion">Fusion</button>
+        <button class="filter-btn" data-filter="necklace">Necklaces</button>
+        <button class="filter-btn" data-filter="earrings">Earrings</button>
+        <button class="filter-btn" data-filter="bangles">Bangles</button>
+      </div>
+      <div class="products-grid" role="list">
+
+        <!-- Card 1 -->
+        <article class="product-card reveal" data-category="traditional" data-type="necklace" data-occasion="bridal"
+          role="listitem">
+          <div class="product-img-wrap" role="img" aria-label="Kundan Bridal Necklace">
+            <img src="images/image 7.jpg" alt="Kundan Bridal Choker - Traditional" class="product-real-img front" />
+            <img src="images/image 7.jpg" alt="Kundan Bridal Choker - Modern" class="product-real-img back"
+              style="filter:saturate(0.8) brightness(1.05)" />
+          </div>
+          <span class="product-badge">Bestseller</span>
+          <button class="product-wishlist" aria-label="Wishlist Kundan Bridal Necklace">🤍</button>
+          <div class="product-info">
+            <p class="category">Necklace · Bridal</p>
+            <h3>Kundan Bridal Choker</h3>
+            <p class="price">₹2,499 <s>₹3,200</s></p>
+            <div class="product-actions">
+              <button class="btn btn-primary" onclick="addToCart('Kundan Bridal Choker','₹2,499','📿','Traditional')"
+                aria-label="Add Kundan Bridal Choker to cart">Add to Cart</button>
+              <button class="btn btn-outline"
+                onclick="openQuickView('Kundan Bridal Choker','₹2,499','p-traditional','p-modern','Handcrafted kundan choker with meenakari detailing. Perfect for bridal and festive occasions.','📿')"
+                aria-label="Quick view Kundan Bridal Choker">Quick View</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card reveal delay-1" data-category="modern" data-type="earrings"
+          data-occasion="everyday" role="listitem">
+          <div class="product-img-wrap" role="img" aria-label="Boho Gold Jhumka Earrings">
+            <img src="images/image 10.jpg" alt="Boho Gold Jhumka - Traditional" class="product-real-img front" />
+            <img src="images/image 10.jpg" alt="Boho Gold Jhumka - Gen Z" class="product-real-img back"
+              style="filter:saturate(1.2) hue-rotate(15deg)" />
+          </div>
+          <span class="product-badge" style="background:var(--teal)">New</span>
+          <button class="product-wishlist" aria-label="Wishlist Boho Gold Jhumka">🤍</button>
+          <div class="product-info">
+            <p class="category">Earrings · Everyday</p>
+            <h3>Boho Gold Jhumka</h3>
+            <p class="price">₹899 <s>₹1,200</s></p>
+            <div class="product-actions">
+              <button class="btn btn-primary" onclick="addToCart('Boho Gold Jhumka','₹899','💛','Modern')">Add to
+                Cart</button>
+              <button class="btn btn-outline"
+                onclick="openQuickView('Boho Gold Jhumka','₹899','p-earring','p-modern','Lightweight gold-toned jhumkas with tribal textures, styled for both kurtas and co-ord sets.','💛')">Quick
+                View</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card reveal delay-2" data-category="fusion" data-type="necklace" data-occasion="festive"
+          role="listitem">
+          <div class="product-img-wrap" role="img" aria-label="Fusion Layered Necklace">
+            <img src="images/image 6.webp" alt="Phulkari Layered Necklace - Fusion" class="product-real-img front" />
+            <img src="images/image 6.webp" alt="Phulkari Layered Necklace - Street Style" class="product-real-img back"
+              style="filter:saturate(1.3)" />
+          </div>
+          <span class="product-badge" style="background:var(--mustard);color:var(--dark)">Trending</span>
+          <button class="product-wishlist" aria-label="Wishlist Fusion Layered Necklace">🤍</button>
+          <div class="product-info">
+            <p class="category">Necklace · Fusion</p>
+            <h3>Phulkari Layered Necklace</h3>
+            <p class="price">₹1,499 <s>₹2,000</s></p>
+            <div class="product-actions">
+              <button class="btn btn-primary"
+                onclick="addToCart('Phulkari Layered Necklace','₹1,499','🌿','Fusion')">Add to Cart</button>
+              <button class="btn btn-outline"
+                onclick="openQuickView('Phulkari Layered Necklace','₹1,499','p-fusion','p-modern','Inspired by Phulkari threads, this layered piece bridges tradition and streetwear effortlessly.','🌿')">Quick
+                View</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card reveal delay-3" data-category="traditional" data-type="bangles"
+          data-occasion="bridal" role="listitem">
+          <div class="product-img-wrap" role="img" aria-label="Meenakari Gold Bangles Set">
+            <img src="images/image 9.jpeg" alt="Meenakari Bangle Set - Traditional" class="product-real-img front" />
+            <img src="images/image 9.jpeg" alt="Meenakari Bangle Set - Modern" class="product-real-img back"
+              style="filter:brightness(1.1)" />
+          </div>
+          <button class="product-wishlist" aria-label="Wishlist Meenakari Bangles">🤍</button>
+          <div class="product-info">
+            <p class="category">Bangles · Bridal</p>
+            <h3>Meenakari Bangle Set (6)</h3>
+            <p class="price">₹1,999 <s>₹2,800</s></p>
+            <div class="product-actions">
+              <button class="btn btn-primary"
+                onclick="addToCart('Meenakari Bangle Set','₹1,999','🔵','Traditional')">Add to Cart</button>
+              <button class="btn btn-outline"
+                onclick="openQuickView('Meenakari Bangle Set','₹1,999','p-bangle','p-modern','Set of 6 meenakari bangles with vibrant enamel work. A statement piece for every occasion.','🔵')">Quick
+                View</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div style="text-align:center;margin-top:3rem" class="reveal">
+        <a href="shop.html" class="btn btn-gold">View All Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ INSPIRATION TEASER ══ -->
+  <section class="inspiration-section section" aria-labelledby="insp-heading">
+    <div class="container">
+      <div class="inspiration-header reveal">
+        <span class="section-label" style="color:var(--gold-light)">Cultural Roots</span>
+        <h2 class="section-title light" id="insp-heading">Motifs That Tell <span>Stories</span></h2>
+      </div>
+      <div class="inspiration-313-grid">
+        <!-- Item 1 -->
+        <div class="inspiration-item-aligned reveal">
+          <div class="ornamental-frame">
+            <img src="images/w.webp" alt="Phulkari Detail" />
+          </div>
+          <div class="inspiration-details">
+            <h4>Phulkari Roots</h4>
+            <p>Threadwork that tells the story of blooming fields and sisterhood.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 (Central) -->
+        <div class="inspiration-item-aligned central reveal delay-1">
+          <div class="ornamental-frame">
+            <img src="images/z.webp" alt="Woman in Styling" class="central-feature-img" />
+          </div>
+          <div class="inspiration-details">
+            <h4>The Spirit of Shringaar</h4>
+            <p>Jewelry shouldn't just be worn; it should be lived in.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="inspiration-item-aligned reveal delay-2">
+          <div class="ornamental-frame">
+            <img src="images/v.webp" alt="Modern Styling" />
+          </div>
+          <div class="inspiration-details">
+            <h4>Modern Fusion</h4>
+            <p>Reimagining traditional silhouettes for the modern Gen Z wardrobe.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem" class="reveal">
+        <a href="inspiration.html" class="btn btn-outline"
+          style="border-color:var(--gold-light);color:var(--gold-light)">Explore All Motifs →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="testimonials-section section" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <span class="section-label">Reviews</span>
+        <h2 class="section-title" id="reviews-heading">Loved by <span>Our Tribe</span></h2>
+      </div>
+      <div style="overflow:hidden;position:relative">
+        <div class="testimonial-track" role="list">
+
+          <div class="testimonial-card reveal" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"The Kundan choker I bought was even more beautiful in person. Wearing it to my
+              cousin's wedding felt like carrying a piece of Punjab on me."</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true">P</div>
+              <div>
+                <div class="reviewer-name">Parmeet Kaur</div>
+                <div class="reviewer-loc">📍 Amritsar</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal delay-1" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"I styled the jhumkas with my mom jeans and a crop top and literally everyone
+              stopped me to ask where I got them from. Haar Shringaar is elite!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true"
+                style="background:linear-gradient(135deg,#4A1060,#D9C8F0)">S</div>
+              <div>
+                <div class="reviewer-name">Simran Dhaliwal</div>
+                <div class="reviewer-loc">📍 Chandigarh</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal delay-2" role="listitem">
+            <div class="stars" aria-label="4 stars">★★★★☆</div>
+            <p class="testimonial-text">"The maang tikka arrived beautifully packaged. The craftsmanship is incredible —
+              you can feel the heritage in every detail. Will definitely reorder!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true"
+                style="background:linear-gradient(135deg,#1A4A4A,#7ABFB5)">N</div>
+              <div>
+                <div class="reviewer-name">Navpreet Singh</div>
+                <div class="reviewer-loc">📍 Delhi</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal delay-3" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"As someone who grew up in Punjab but lives abroad, wearing Haar Shringaar feels
+              like home. The fusion collection is *chef's kiss*."</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" aria-hidden="true"
+                style="background:linear-gradient(135deg,#5C4A1A,#F0C97A)">H</div>
+              <div>
+                <div class="reviewer-name">Harleen Brar</div>
+                <div class="reviewer-loc">📍 London (UK)</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="testimonial-nav" role="group" aria-label="Testimonial navigation">
+        <button class="t-nav-btn t-prev" aria-label="Previous testimonial">←</button>
+        <button class="t-nav-btn t-next" aria-label="Next testimonial">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ NEWSLETTER ══ -->
+  <div class="newsletter-strip" role="complementary" aria-labelledby="newsletter-heading">
+    <div class="container" style="position:relative">
+      <span style="font-size:2.5rem" aria-hidden="true">🌸</span>
+      <h3 id="newsletter-heading">Join Our Cultural Circle</h3>
+      <p>Get early access to collections, styling tips & festive offers</p>
+      <form class="newsletter-form" aria-label="Newsletter signup">
+        <label for="newsletterEmail" class="sr-only">Email address</label>
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required aria-required="true" />
+        <button type="submit" class="btn btn-gold">Subscribe ✦</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><a href="index.html">Haar Shringaar</a></div>
+          <p>Celebrating Punjab's timeless jewelry tradition for the modern woman. Handcrafted with love, worn with
+            pride.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" aria-label="Instagram" title="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest" title="Pinterest">📌</a>
+            <a href="#" aria-label="Facebook" title="Facebook">📘</a>
+            <a href="#" aria-label="YouTube" title="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="inspiration.html">Inspiration</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="shop.html">Bridal Sets</a></li>
+            <li><a href="shop.html">Everyday Wear</a></li>
+            <li><a href="shop.html">Fusion Edit</a></li>
+            <li><a href="shop.html">Maang Tikka</a></li>
+            <li><a href="shop.html">Jhumkas</a></li>
+            <li><a href="shop.html">Bangles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="font-size:0.85rem;opacity:0.75;margin-bottom:1rem">New arrivals, styling stories & exclusive deals.
+          </p>
+          <form class="newsletter-form" style="flex-direction:column;gap:0.5rem;max-width:100%"
+            aria-label="Footer newsletter">
+            <input type="email" placeholder="Your email" style="border-radius:8px;padding:10px 14px;font-size:0.85rem"
+              required />
+            <button type="submit" class="btn btn-gold"
+              style="border-radius:8px;padding:10px;font-size:0.82rem">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Haar Shringaar. All rights reserved. Made with ❤️ in Punjab.</p>
+        <p>Privacy Policy · Returns Policy · Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ QUICK VIEW MODAL ══ -->
+  <div class="modal-overlay" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <div class="modal-grid">
+        <div class="modal-images">
+          <div class="modal-img modal-traditional" aria-label="Traditional style"></div>
+          <div class="modal-img modal-modern" aria-label="Modern style"></div>
+        </div>
+        <div class="modal-info">
+          <h3 class="modal-title" id="modal-title-text"></h3>
+          <p class="modal-price price"></p>
+          <div class="style-toggle-row" role="group" aria-label="Style options">
+            <button class="style-tag-btn traditional active">Traditional</button>
+            <button class="style-tag-btn modern">Modern</button>
+          </div>
+          <p class="modal-desc"></p>
+          <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.2rem">
+            <button class="btn btn-primary modal-add" aria-label="Add to cart">Add to Cart 🛍️</button>
+            <a href="shop.html" class="btn btn-outline">See More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LIGHTBOX MODAL ══ -->
+  <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="modal-box" style="max-width:480px;text-align:center;padding:3rem 2rem">
+      <button class="lb-close modal-close" aria-label="Close lightbox">✕</button>
+      <div class="lb-icon" style="font-size:5rem;margin-bottom:1rem" aria-hidden="true"></div>
+      <h3 class="lb-title" id="lb-title"
+        style="font-family:var(--font-head);font-size:1.8rem;color:var(--dark);margin-bottom:0.8rem"></h3>
+      <p class="lb-desc" style="line-height:1.8;opacity:0.8"></p>
+    </div>
+  </div>
+
+  <!-- ══ CART SIDEBAR ══ -->
+  <div class="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-sidebar" role="complementary" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h4>🛍️ My Cart</h4>
+      <button class="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" aria-live="polite"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span><span class="cart-total-amount">₹0</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:0.6rem"
+        onclick="showToast('🚀 Checkout coming soon!')">Checkout →</button>
+      <button class="btn btn-outline" style="width:100%;justify-content:center"
+        onclick="document.querySelector('.cart-sidebar').classList.remove('open');document.querySelector('.cart-overlay').classList.remove('open')">Continue
+        Shopping</button>
+    </div>
+  </aside>
+
+  <!-- Screen reader only utility -->
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0
+    }
+  </style>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

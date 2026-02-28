@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Haar Shringaar</title>
+    <meta name="description"
+        content="Shop Haar Shringaar's full collection of Punjabi-inspired jewelry — traditional, modern, and fusion styles." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="nav-container">
+            <div class="logo"><a href="index.html">Haar Shringaar<span class="logo-tagline">Jewelry Woven with
+                        Culture</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="inspiration.html">Inspiration</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="cart-trigger" aria-label="Cart">🛍️<span class="cart-count">0</span></button></li>
+                <li><a href="shop.html" class="btn-nav">Shop Now</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </nav>
+        <nav class="mobile-menu">
+            <a href="index.html">Home</a><a href="about.html">About Us</a><a href="shop.html">Shop</a>
+            <a href="inspiration.html">Inspiration</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="page-hero silk-texture">
+        <div class="hero-slides">
+            <div class="hero-slide active"><img src="images/sa.webp" class="hero-slide-img" alt="Shop Heritage" /></div>
+            <div class="hero-slide"><img src="images/z.webp" class="hero-slide-img" alt="Shop Style" /></div>
+            <div class="hero-slide"><img src="images/qam.webp" class="hero-slide-img" alt="Shop Elegance" /></div>
+            <div class="hero-slide"><img src="images/han.jpeg" class="hero-slide-img" alt="Shop Tradition" /></div>
+        </div>
+        <div class="hero-overlay" style="background: rgba(44,24,16,0.5);"></div>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Shop</span></div>
+        <h1>Our <em>Collection</em></h1>
+        <p>Hover over any card to see it styled both ways — traditional & modern</p>
+    </section>
+
+    <section class="shop-section section luxury-print phulkari-pattern-bg" id="fusion">
+        <div class="container">
+            <div class="filter-bar reveal" role="group" aria-label="Product filters">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <div class="filter-group">
+                    <span class="filter-label">Style:</span>
+                    <button class="filter-btn" data-filter="traditional">Traditional</button>
+                    <button class="filter-btn" data-filter="modern">Modern</button>
+                    <button class="filter-btn" data-filter="fusion">Fusion</button>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">Category:</span>
+                    <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+                    <button class="filter-btn" data-filter="hair-pins">Hair Pins</button>
+                    <button class="filter-btn" data-filter="prandas">Prandas</button>
+                    <button class="filter-btn" data-filter="jumkas">Jumkas</button>
+                    <button class="filter-btn" data-filter="bahu-bali">Bahu Bali Earrings</button>
+                    <button class="filter-btn" data-filter="maangtikka">Maang Tikka</button>
+                    <button class="filter-btn" data-filter="bridal">Bridal</button>
+                </div>
+            </div>
+
+            <div class="products-grid" role="list">
+
+                <article class="product-card reveal" data-category="traditional" data-type="necklace"
+                    data-occasion="bridal" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 7.jpg" alt="Kundan Bridal Choker" class="product-real-img front" />
+                        <img src="images/image 7.jpg" alt="Kundan Bridal Choker Modern" class="product-real-img back"
+                            style="filter:saturate(0.8) brightness(1.05)" />
+                    </div>
+                    <span class="product-badge">Bestseller</span><button class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Necklace · Bridal</p>
+                        <h3>Kundan Bridal Choker</h3>
+                        <p class="price">₹2,499 <s>₹3,200</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Kundan Bridal Choker','₹2,499','📿','Traditional')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Kundan Bridal Choker','₹2,499','images/image 7.jpg','images/image 7.jpg','Handcrafted kundan choker with meenakari detailing. Perfect for bridal and festive occasions.','📿')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-1" data-category="modern" data-type="earrings"
+                    data-occasion="everyday" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 4.webp" alt="Boho Gold Jhumka" class="product-real-img front" />
+                        <img src="images/image 4.webp" alt="Boho Gold Jhumka Gen Z" class="product-real-img back"
+                            style="filter:saturate(1.2) hue-rotate(15deg)" />
+                    </div>
+                    <span class="product-badge" style="background:var(--teal)">New</span><button
+                        class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Earrings · Everyday</p>
+                        <h3>Boho Gold Jhumka</h3>
+                        <p class="price">₹899 <s>₹1,200</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Boho Gold Jhumka','₹899','💛','Modern')">Add to Cart</button><button
+                                class="btn btn-outline"
+                                onclick="openQuickView('Boho Gold Jhumka','₹899','images/image 4.webp','images/image 4.webp','Lightweight gold-toned jhumkas with tribal textures. Styled for kurtas and co-ord sets.','💛')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-2" data-category="fusion" data-type="necklace"
+                    data-occasion="festive" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 6.webp" alt="Phulkari Layered Necklace" class="product-real-img front" />
+                        <img src="images/image 6.webp" alt="Phulkari Necklace Street Style"
+                            class="product-real-img back" style="filter:saturate(1.3)" />
+                    </div>
+                    <span class="product-badge"
+                        style="background:var(--mustard);color:var(--dark)">Trending</span><button
+                        class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Necklace · Fusion</p>
+                        <h3>Phulkari Layered Necklace</h3>
+                        <p class="price">₹1,499 <s>₹2,000</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Phulkari Layered Necklace','₹1,499','🌿','Fusion')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Phulkari Layered Necklace','₹1,499','images/image 6.webp','images/image 6.webp','Inspired by Phulkari threads, this layered piece bridges tradition and streetwear.','🌿')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-3" data-category="traditional" data-type="bangles"
+                    data-occasion="bridal" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 9.jpeg" alt="Meenakari Bangle Set" class="product-real-img front" />
+                        <img src="images/image 9.jpeg" alt="Meenakari Bangles Modern" class="product-real-img back"
+                            style="filter:brightness(1.1)" />
+                    </div>
+                    <button class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Bangles · Bridal</p>
+                        <h3>Meenakari Bangle Set (6)</h3>
+                        <p class="price">₹1,999 <s>₹2,800</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Meenakari Bangle Set','₹1,999','🔵','Traditional')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Meenakari Bangle Set','₹1,999','images/imahe1.jpeg','images/imahe1.jpeg','Set of 6 meenakari bangles with vibrant enamel work.','🔵')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <!-- NEW PRODUCTS ADDED TO EXCEED 15 ITEMS -->
+                <article class="product-card reveal" data-category="traditional" data-type="prandas"
+                    data-occasion="festive" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 11.jpg" alt="Golden Phulkari Pranda" class="product-real-img front" />
+                        <img src="images/image 11.jpg" alt="Pranda Street Style" class="product-real-img back"
+                            style="filter:sepia(0.3)" />
+                    </div>
+                    <span class="product-badge">Cultural Icon</span>
+                    <div class="product-info">
+                        <p class="category">Prandas · Festive</p>
+                        <h3>Golden Phulkari Pranda</h3>
+                        <p class="price">₹1,299 <s>₹1,800</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Golden Phulkari Pranda','₹1,299','🎀','Traditional')">Add to
+                                Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Golden Phulkari Pranda','₹1,299','images/image 11.jpg','images/image 11.jpg','Traditional hair accessory with meticulous silk thread work and gold beads.','🎀')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-1" data-category="fusion" data-type="bahu-bali"
+                    data-occasion="party" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 3.jpg" alt="Bahu Bali Saharas" class="product-real-img front" />
+                        <img src="images/image 2.webp" alt="Gen Z Bahu Bali" class="product-real-img back" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Bahu Bali · Fusion</p>
+                        <h3>Royal Saharas (Bahu Bali)</h3>
+                        <p class="price">₹1,599 <s>₹2,200</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Royal Saharas','₹1,599','👂','Fusion')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Royal Saharas','₹1,599','images/image 3.jpg','images/image 2.webp','Heavy chained earrings with intricate kundan attachments.','👂')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-2" data-category="modern" data-type="hair-pins"
+                    data-occasion="everyday" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 5.jpeg" alt="Paisley Hair Pin" class="product-real-img front" />
+                        <img src="images/image 5.jpeg" alt="Modern Styling" class="product-real-img back"
+                            style="filter:grayscale(0.5) contrast(1.2)" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Hair Pins · Modern</p>
+                        <h3>Paisley Gold Clip</h3>
+                        <p class="price">₹450 <s>₹650</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Paisley Gold Clip','₹450','📎','Modern')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Paisley Gold Clip','₹450','images/image 5.jpeg','images/image 5.jpeg','Minimalist paisley design for everyday elegance.','📎')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="traditional" data-type="maangtikka"
+                    data-occasion="bridal" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 8.jpeg" alt="Pearl Maang Tikka" class="product-real-img front" />
+                        <img src="images/image 8.jpeg" alt="Fusion Tikka" class="product-real-img back" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Maang Tikka · Traditional</p>
+                        <h3>Chand Bali Tikka</h3>
+                        <p class="price">₹799 <s>₹1,000</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Chand Bali Tikka','₹799','🌕','Traditional')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Chand Bali Tikka','₹799','images/image 8.jpeg','images/image 8.jpeg','A moon-shaped head ornament with seed pearls.','🌕')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-1" data-category="fusion" data-type="necklaces"
+                    data-occasion="festive" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 9.jpeg" alt="Kundan Mala" class="product-real-img front" />
+                        <img src="images/p.jpg" alt="Mala with Blazer" class="product-real-img back" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Necklaces · Fusion</p>
+                        <h3>Heritage Kundan Mala</h3>
+                        <p class="price">₹3,200 <s>₹4,500</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Kundan Mala','₹3,200','⛓️','Fusion')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Kundan Mala','₹3,200','images/image 9.jpeg','images/p.jpg','A long layered kundan mala with emerald green accents.','⛓️')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-2" data-category="modern" data-type="jumkas"
+                    data-occasion="party" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 2.webp" alt="Pastel Jhumkas" class="product-real-img front" />
+                        <img src="images/v.webp" alt="Gen Z Jhumka Look" class="product-real-img back" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Jumkas · Modern</p>
+                        <h3>Larkspur Pastel Jhumkas</h3>
+                        <p class="price">₹1,150 <s>₹1,500</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Pastel Jhumkas','₹1,150','🌸','Modern')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Pastel Jhumkas','₹1,150','images/image 2.webp','images/v.webp','Matte finish pastel jhumkas with modern beadwork.','🌸')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-3" data-category="traditional" data-type="bridal"
+                    data-occasion="wedding" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/mag e 12.jpeg" alt="Full Bridal Set" class="product-real-img front" />
+                        <img src="images/mag e 12.jpeg" alt="Bridal Preview" class="product-real-img back" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Bridal · Traditional</p>
+                        <h3>Patiala Royal Bridal Set</h3>
+                        <p class="price">₹8,500 <s>₹12,000</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Royal Bridal Set','₹8,500','👑','Traditional')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Royal Bridal Set','₹8,500','images/mag e 12.jpeg','images/mag e 12.jpeg','Complete set including necklace, earrings, and tikka.','👑')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="modern" data-type="hair-pins"
+                    data-occasion="everyday" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 7.jpg" alt="Minimalist Gold Pin" class="product-real-img front" />
+                        <img src="images/image 7.jpg" alt="Street Style Styling" class="product-real-img back"
+                            style="filter:contrast(1.2) brightness(0.9)" />
+                    </div>
+                    <div class="product-info">
+                        <p class="category">Hair Pins · Modern</p>
+                        <h3>Z-Star Minimal Pin</h3>
+                        <p class="price">₹350 <s>₹450</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Z-Star Pin','₹350','⭐','Modern')">Add to Cart</button>
+                            <button class="btn btn-outline"
+                                onclick="openQuickView('Z-Star Pin','₹350','images/x.avif','images/x.avif','Star-shaped gold pin for simple, modern hairstyling.','⭐')">Quick
+                                View</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal" data-category="traditional" data-type="maangtikka"
+                    data-occasion="bridal" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 5.jpeg" alt="Royal Polki Maang Tikka" class="product-real-img front" />
+                        <img src="images/image 8.jpeg" alt="Maang Tikka Minimalist" class="product-real-img back"
+                            style="filter:brightness(1.05)" />
+                    </div>
+                    <span class="product-badge">Bridal</span><button class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Maang Tikka · Bridal</p>
+                        <h3>Royal Polki Maang Tikka</h3>
+                        <p class="price">₹3,299 <s>₹4,500</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Royal Polki Maang Tikka','₹3,299','✨','Traditional')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Royal Polki Maang Tikka','₹3,299','images/image 5.jpeg','images/image 8.jpeg','Polki stone maang tikka with intricate gold filigree work. A timeless bridal heirloom.','✨')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-1" data-category="fusion" data-type="earrings"
+                    data-occasion="everyday" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 9.jpeg" alt="Teal Enamel Drop Earrings" class="product-real-img front" />
+                        <img src="images/image 9.jpeg" alt="Teal Earrings Indie" class="product-real-img back"
+                            style="filter:hue-rotate(20deg) saturate(1.2)" />
+                    </div>
+                    <span class="product-badge" style="background:var(--soft-green);color:var(--dark)">Eco</span><button
+                        class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Earrings · Fusion</p>
+                        <h3>Teal Enamel Drop Earrings</h3>
+                        <p class="price">₹649 <s>₹850</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Teal Enamel Drop Earrings','₹649','💚','Fusion')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Teal Enamel Drop Earrings','₹649','images/image 9.jpeg','images/image 9.jpeg','Teal enamel drops with Punjabi folk art motifs. Great for casual and festive styling.','💚')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-2" data-category="modern" data-type="necklace"
+                    data-occasion="everyday" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/mag e 12.jpeg" alt="Lavender Charm Chain" class="product-real-img front" />
+                        <img src="images/mag e 12.jpeg" alt="Lavender Chain Festive" class="product-real-img back"
+                            style="filter:saturate(0.9) brightness(1.1)" />
+                    </div>
+                    <span class="product-badge" style="background:var(--lavender);color:var(--dark)">Viral</span><button
+                        class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Necklace · Modern</p>
+                        <h3>Lavender Charm Chain</h3>
+                        <p class="price">₹799 <s>₹1,100</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Lavender Charm Chain','₹799','💜','Modern')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Lavender Charm Chain','₹799','images/mag e 12.jpeg','images/mag e 12.jpeg','Gen Z-approved lavender charm chain with traditional paisley pendants. Went viral on Reels!','💜')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card reveal delay-3" data-category="traditional" data-type="earrings"
+                    data-occasion="festive" role="listitem">
+                    <div class="product-img-wrap">
+                        <img src="images/image 11.jpg" alt="Ruby Chandbali Earrings" class="product-real-img front" />
+                        <img src="images/image 11.jpg" alt="Chandbali Fusion" class="product-real-img back"
+                            style="filter:saturate(1.1) hue-rotate(-10deg)" />
+                    </div>
+                    <button class="product-wishlist">🤍</button>
+                    <div class="product-info">
+                        <p class="category">Earrings · Festive</p>
+                        <h3>Ruby Chandbali Earrings</h3>
+                        <p class="price">₹1,299 <s>₹1,800</s></p>
+                        <div class="product-actions"><button class="btn btn-primary"
+                                onclick="addToCart('Ruby Chandbali Earrings','₹1,299','🔴','Traditional')">Add to
+                                Cart</button><button class="btn btn-outline"
+                                onclick="openQuickView('Ruby Chandbali Earrings','₹1,299','images/image 11.jpg','images/image 11.jpg','Moon-shaped chandbali earrings with ruby-red stone inlays. Perfect for Diwali and weddings.','🔴')">Quick
+                                View</button></div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK VIEW MODAL -->
+    <div class="modal-overlay" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
+        <div class="modal-box">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-grid">
+                <div class="modal-images">
+                    <div class="modal-img modal-traditional"></div>
+                    <div class="modal-img modal-modern"></div>
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title" id="modal-title-text"></h3>
+                    <p class="modal-price price"></p>
+                    <div class="style-toggle-row"><button
+                            class="style-tag-btn traditional active">Traditional</button><button
+                            class="style-tag-btn modern">Modern</button></div>
+                    <p class="modal-desc"></p>
+                    <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.2rem">
+                        <button class="btn btn-primary modal-add">Add to Cart 🛍️</button>
+                        <a href="shop.html" class="btn btn-outline">See More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="newsletter-strip">
+        <div class="container" style="position:relative">
+            <h3>New Arrivals Every Week 🌸</h3>
+            <p>Subscribe for first access to limited edition pieces</p>
+            <form class="newsletter-form"><input type="email" placeholder="Your email" required /><button type="submit"
+                    class="btn btn-gold">Subscribe</button></form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><a href="index.html">Haar Shringaar</a></div>
+                    <p>Celebrating Punjab's timeless jewelry tradition for the modern woman.</p>
+                    <div class="footer-social"><a href="#">📷</a><a href="#">📌</a><a href="#">📘</a><a href="#">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#">Bridal Sets</a></li>
+                        <li><a href="#">Everyday</a></li>
+                        <li><a href="#">Fusion Edit</a></li>
+                        <li><a href="#">Maang Tikka</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Haar Shringaar. All rights reserved.</p>
+                <p>Privacy Policy · Terms</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay"></div>
+    <aside class="cart-sidebar" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h4>🛍️ My Cart</h4><button class="cart-close">✕</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total:</span><span class="cart-total-amount">₹0</span></div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center"
+                onclick="showToast('🚀 Checkout coming soon!')">Checkout →</button>
+        </div>
+    </aside>
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0
+        }
+    </style>
+    <script src="main.js"></script>
+</body>
+
+</html>
