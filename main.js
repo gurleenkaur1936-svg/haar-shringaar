@@ -377,3 +377,47 @@ window.openBlogArticle = function (slug) {
 
   modal.classList.add('open');
 };
+
+/* ── Premium AI Chatbot ── */
+(function initChatbot() {
+  const chatHTML = `
+    <div class="chat-widget-container">
+      <button class="chat-widget-btn" aria-label="Open Chat">
+        <img src="images/chaticon.png" alt="Haar Shringaar Logo" class="chat-widget-logo">
+      </button>
+      <div class="chat-widget-popup">
+        <button class="chat-close-btn-outside" aria-label="Close Chat">✕</button>
+        <div class="chat-popup-body" id="chat-popup-body">
+          <!-- iframe injected here on open -->
+        </div>
+      </div>
+    </div>
+  `;
+  document.body.insertAdjacentHTML('beforeend', chatHTML);
+
+  const btn = document.querySelector('.chat-widget-btn');
+  const popup = document.querySelector('.chat-widget-popup');
+  const closeBtn = document.querySelector('.chat-close-btn-outside');
+  const body = document.getElementById('chat-popup-body');
+  let iframeLoaded = false;
+
+  btn.addEventListener('click', () => {
+    popup.classList.add('open');
+    btn.classList.add('hidden');
+    if (!iframeLoaded) {
+      body.innerHTML = `<iframe
+        src="https://www.chatbase.co/chatbot-iframe/KEsyaxpYXl9D1U2TLF7Fj"
+        width="100%"
+        height="100%"
+        frameborder="0"
+        allow="microphone">
+      </iframe>`;
+      iframeLoaded = true;
+    }
+  });
+
+  closeBtn.addEventListener('click', () => {
+    popup.classList.remove('open');
+    btn.classList.remove('hidden');
+  });
+})();
